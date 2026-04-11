@@ -1,5 +1,4 @@
 import { useEffect, useRef } from "react";
-
 const COLS = 7;
 const ROWS = 7;
 
